@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="musicplayer" content="width=device-width, initial-scale=1.0">
+        <title>J Music Player</title>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!-- 전체 배경을 채울 영역 -->
+        <div class="backgound-overlay"></div>
+        <!-- backgound-overlay: div가 화면 전체를 덮고 뿌연 이미지를 보여주는 역할 -->
+
+        <!-- 눈에 보이는 유리판 카드 -->
+        <main class="music-card">
+            <!-- 상단 아이콘 (목록 보기 등) -->
+            <header class="card-header">
+                <span class="material-icons">expand_more</span>
+                <span class="now-playing">J_Player</span>
+                <span class="material-icons">queue_music</span>
+            </header>
+            <!-- 앨범 아트 (이미지) -->
+            <div class="album-art"></div>
+            <!-- 노래 정보 (제목 및 가수) -->
+            <div class="song-info">
+                <h1 class="song-title">Dream</h1>
+                <p class="artist-name">LISA</p>
+            </div>
+            <!-- 재생 바 -->
+            <div class="progress-area">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="time-info">
+                    <span>1:24</span>
+                    <span>3:42</span>
+                </div>
+            </div>
+            <!-- 컨트롤 버튼 (이전, 재생, 다음) -->
+            <footer class="controls">
+                <span class="material-icons">skip_previous</span>
+                <!-- material-icons: 구글에서 제공하는 아이콘 라이브러리 -->
+
+                <!-- 재생 버튼은 조금 더 크게 강조 -->
+                <span class="material-icons play-btn">play_circle_filled</span>
+                <!-- play_circle_filled라고만 적으면 예쁜 버튼이 뜬다. -->
+                <span class="material-icons">skip_next</span>
+            </footer>
+        </main>
+    </body>
+</html>
